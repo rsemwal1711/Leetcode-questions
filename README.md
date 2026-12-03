@@ -71,6 +71,7 @@
 | [0622-design-circular-queue](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0622-design-circular-queue) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0648-replace-words](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0648-replace-words) |
+| [0654-maximum-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0654-maximum-binary-tree) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0692-top-k-frequent-words](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0692-top-k-frequent-words) |
 | [0695-max-area-of-island](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0695-max-area-of-island) |
@@ -299,6 +300,7 @@
 | [0445-add-two-numbers-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0503-next-greater-element-ii) |
+| [0654-maximum-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0739-daily-temperatures) |
@@ -345,6 +347,7 @@
 | [0623-add-one-row-to-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0623-add-one-row-to-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0654-maximum-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0654-maximum-binary-tree) |
 | [0655-print-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0655-print-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -446,6 +449,7 @@
 | [0623-add-one-row-to-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0623-add-one-row-to-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0654-maximum-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0654-maximum-binary-tree) |
 | [0655-print-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0655-print-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -716,6 +720,7 @@
 | [0190-reverse-bits](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0190-reverse-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0347-top-k-frequent-elements) |
+| [0654-maximum-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0654-maximum-binary-tree) |
 | [0973-k-closest-points-to-origin](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0973-k-closest-points-to-origin) |
 ## Bit Manipulation
 |  |
@@ -881,6 +886,7 @@
 | [0316-remove-duplicate-letters](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0316-remove-duplicate-letters) |
 | [0456-132-pattern](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0503-next-greater-element-ii) |
+| [0654-maximum-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0654-maximum-binary-tree) |
 | [0739-daily-temperatures](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0739-daily-temperatures) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -1224,4 +1230,8 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1352-product-of-the-last-k-numbers) |
+## Cartesian Tree
+|  |
+| ------- |
+| [0654-maximum-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0654-maximum-binary-tree) |
 <!---LeetCode Topics End-->
