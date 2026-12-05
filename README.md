@@ -301,6 +301,7 @@
 | [0445-add-two-numbers-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0503-next-greater-element-ii) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0654-maximum-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0735-asteroid-collision) |
@@ -346,6 +347,7 @@
 | [0513-find-bottom-left-tree-value](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0538-convert-bst-to-greater-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0538-convert-bst-to-greater-tree) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0623-add-one-row-to-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0623-add-one-row-to-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -385,6 +387,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0538-convert-bst-to-greater-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0538-convert-bst-to-greater-tree) |
 | [0547-number-of-provinces](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0547-number-of-provinces) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0623-add-one-row-to-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0623-add-one-row-to-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0653-two-sum-iv-input-is-a-bst) |
