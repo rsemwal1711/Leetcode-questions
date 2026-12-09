@@ -321,6 +321,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2000-reverse-prefix-of-word](https://github.com/rsemwal1711/Leetcode-questions/tree/master/2000-reverse-prefix-of-word) |
 | [2390-removing-stars-from-a-string](https://github.com/rsemwal1711/Leetcode-questions/tree/master/2390-removing-stars-from-a-string) |
+| [3174-clear-digits](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
@@ -646,6 +647,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3163-string-compression-iii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3163-string-compression-iii) |
+| [3174-clear-digits](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3174-clear-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -765,6 +767,7 @@
 | [2553-separate-the-digits-in-an-array](https://github.com/rsemwal1711/Leetcode-questions/tree/master/2553-separate-the-digits-in-an-array) |
 | [2679-sum-in-a-matrix](https://github.com/rsemwal1711/Leetcode-questions/tree/master/2679-sum-in-a-matrix) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3174-clear-digits](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
