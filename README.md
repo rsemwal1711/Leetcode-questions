@@ -373,6 +373,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0897-increasing-order-search-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0897-increasing-order-search-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1609-even-odd-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -426,6 +427,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0988-smallest-string-starting-from-leaf) |
 | [1020-number-of-enclaves](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1020-number-of-enclaves) |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1631-path-with-minimum-effort) |
@@ -482,6 +484,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0897-increasing-order-search-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0897-increasing-order-search-tree) |
 | [0988-smallest-string-starting-from-leaf](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0988-smallest-string-starting-from-leaf) |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/1609-even-odd-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
