@@ -163,6 +163,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3904-smallest-stable-index-ii) |
@@ -576,6 +577,7 @@
 | [3483-unique-3-digit-even-numbers](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3842-toggle-light-bulbs) |
 ## Design
 |  |
 | ------- |
@@ -809,6 +811,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3612-process-string-with-special-operations-i) |
+| [3842-toggle-light-bulbs](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3842-toggle-light-bulbs) |
 ## String Matching
 |  |
 | ------- |
@@ -929,6 +932,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
