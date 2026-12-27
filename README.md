@@ -266,6 +266,7 @@
 | [3870-count-commas-in-range](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -688,6 +689,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3612-process-string-with-special-operations-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -812,6 +814,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3612-process-string-with-special-operations-i](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3612-process-string-with-special-operations-i) |
 | [3842-toggle-light-bulbs](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/rsemwal1711/Leetcode-questions/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
