@@ -34,6 +34,7 @@
 | [0130-surrounded-regions](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0135-candy) |
+| [0139-word-break](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0198-house-robber) |
@@ -527,6 +528,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0139-word-break) |
 | [0187-repeated-dna-sequences](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0187-repeated-dna-sequences) |
 | [0202-happy-number](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0202-happy-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0208-implement-trie-prefix-tree) |
@@ -622,6 +624,7 @@
 | [0115-distinct-subsequences](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0127-word-ladder) |
 | [0132-palindrome-partitioning-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0151-reverse-words-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0187-repeated-dna-sequences) |
 | [0208-implement-trie-prefix-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0208-implement-trie-prefix-tree) |
@@ -979,6 +982,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0132-palindrome-partitioning-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0213-house-robber-ii) |
@@ -1149,6 +1153,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0139-word-break) |
 ## Queue
 |  |
 | ------- |
@@ -1159,6 +1164,7 @@
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0208-implement-trie-prefix-tree) |
 | [0648-replace-words](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0648-replace-words) |
 | [0677-map-sum-pairs](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0677-map-sum-pairs) |
@@ -1303,4 +1309,8 @@
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0654-maximum-binary-tree) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/rsemwal1711/Leetcode-questions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
